@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: medical_chatbot
+Version: 1.0.0
+Summary: A medical chatbot using LLM and Langchain
+Author: Rajya Lakshmi Kavuri
+Author-email: rajiikavuri9988@gmail.com
+License-File: LICENSE
+Dynamic: author
+Dynamic: author-email
+Dynamic: license-file
+Dynamic: summary
